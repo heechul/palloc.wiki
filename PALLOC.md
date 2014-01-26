@@ -8,7 +8,8 @@ The source code is available in the following location:
     branch: palloc-3.6
 
 To build the kernel with PALLOC enabled, the following option must be enabled.
-CONFIG_CGROUP_PALLOC=y
+
+    CONFIG_CGROUP_PALLOC=y
 
 Detecting DRAM mappings
 ======================
@@ -16,6 +17,7 @@ See https://github.com/heechul/misc/blob/devel/README-map-detector.md
 
 Usage
 =====
+
     # mount -t cgroup xxx /sys/fs/cgroup
     # echo 0x00183000 > /sys/kernel/debug/palloc/palloc_mask
       --> bank bits: 12, 13, 19, 20 (Non XOR mapping system)
