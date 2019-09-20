@@ -105,24 +105,30 @@ Inferred bank/channel bits: 7, 13, 14, 15
 
 ## Odroid XU4
 
-    $ sudo ./detect-mc-mapping.sh
-    Bit6: 224.75
-    Bit7: 298.68
-    Bit8: 231.80
-    Bit9: 230.92
-    Bit10: 231.63
-    Bit11: 232.02
-    Bit12: 234.32
-    Bit13: 328.76
-    Bit14: 325.96
-    Bit15: 325.65
-    Bit16: 301.31
-    Bit17: 216.84
-    Bit18: 217.11
-    Bit19: 215.45
-    Bit20: 217.65
-    Bit21: 218.23
-    Bit22: 216.67
-    Bit23: 215.89
+	$ sudo ./mc-mapping-pagemap -p 0.8 -n 3
+	mem_size (MB): 1594
+	allocation complete.
+	worker thread begins
+	worker thread begins
+	worker thread begins
+	Bit6: 256.66 MB/s, 249.36 ns
+	Bit7: 411.41 MB/s, 155.56 ns
+	Bit8: 255.51 MB/s, 250.48 ns
+	Bit9: 251.28 MB/s, 254.69 ns
+	Bit10: 258.51 MB/s, 247.57 ns
+	Bit11: 258.60 MB/s, 247.49 ns
+	Bit12: 247.86 MB/s, 258.21 ns
+	Bit13: 409.56 MB/s, 156.27 ns
+	Bit14: 413.98 MB/s, 154.60 ns
+	Bit15: 417.47 MB/s, 153.30 ns
+	Bit16: 415.34 MB/s, 154.09 ns
+	Bit17: 211.40 MB/s, 302.75 ns
+	Bit18: 212.50 MB/s, 301.17 ns
+	Bit19: 211.99 MB/s, 301.90 ns
+	Bit20: 211.59 MB/s, 302.47 ns
+	Bit21: 213.03 MB/s, 300.42 ns
+	Bit22: 211.98 MB/s, 301.92 ns
+	Bit23: 212.28 MB/s, 301.49 ns
+
 
 Inferred bank/channel bits: 7, 13, 14, 15, 16
